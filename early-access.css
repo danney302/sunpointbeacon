@@ -1,9 +1,0 @@
-#apply legend{font-size:1.35rem;font-weight:700;margin-bottom:20px}
-#apply .commit{display:flex;align-items:flex-start;gap:12px;line-height:1.5;font-weight:500}
-#apply .commit input{width:20px;height:20px;flex:none;margin:2px 0;accent-color:#105765}
-#apply textarea{min-height:110px}
-.contact-layout .contact-side h3{margin:24px 0 4px;font-size:1.1rem}
-.contact-layout .contact-side p{margin:4px 0 18px}
-.contact-layout .contact-form-card{overflow-wrap:anywhere}
-#result:focus{outline-offset:6px}
-@media(max-width:760px){.contact-layout{grid-template-columns:1fr}.contact-form-card{padding:18px}#apply button{width:100%}}
